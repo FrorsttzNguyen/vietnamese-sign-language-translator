@@ -150,6 +150,22 @@ h2 {
   cursor: pointer;
 }
 
+.empty-samples {
+  min-height: 180px;
+  display: grid;
+  place-items: center;
+  gap: 8px;
+  text-align: center;
+  border: 1px dashed #bcc8d8;
+  border-radius: 8px;
+  color: #66758a;
+  padding: 18px;
+}
+
+.empty-samples strong {
+  color: #29364a;
+}
+
 .sample-card:hover,
 .sample-card.active {
   border-color: #273447;

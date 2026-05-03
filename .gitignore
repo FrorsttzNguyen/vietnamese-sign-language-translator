@@ -37,6 +37,9 @@ logs/
 
 # Private docs, planning notes, and dataset spreadsheets
 *.md
+!README.md
+!docs/
+!docs/*.md
 *.xlsx
 
 # ML artifacts
@@ -52,6 +55,9 @@ data/raw/*
 !data/raw/.gitkeep
 data/private/*
 !data/private/.gitkeep
+data/samples/labels/*
+!data/samples/labels/.gitkeep
+!data/samples/labels/sample_manifest.example.csv
 data/samples/videos/*
 !data/samples/videos/.gitkeep
 

@@ -224,7 +224,13 @@ function App() {
           </div>
 
           <div className="sample-list">
-            {samples.map((sample) => (
+            {samples.length === 0 ? (
+              <div className="empty-samples">
+                <FileVideo size={26} />
+                <strong>No public samples bundled</strong>
+                <span>Upload a video to test the vision baseline, or add a private local manifest.</span>
+              </div>
+            ) : samples.map((sample) => (
               <button
                 type="button"
                 key={sample.sample_id}

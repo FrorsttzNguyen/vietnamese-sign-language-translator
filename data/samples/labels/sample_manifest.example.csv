@@ -1,3 +1,2 @@
-sample_id,video_filename,expected_text,gloss_sequence,split,notes
-sample_001,sample_001.mp4,Tôi muốn học lập trình.,TOI MUON HOC LAP_TRINH,test,clear short sample
-
+sample_id,video_filename,preview_video_filename,expected_text,gloss_sequence,label,split,signer,vid,notes
+ID1,ID1.mp4,preview/ID1.mp4,Example expected sentence.,EXAMPLE/GLOSS/SEQUENCE,0,0,demo-signer,demo-video,Add your own local sample manifest. Do not commit private dataset rows.
