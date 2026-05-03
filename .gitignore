@@ -38,7 +38,6 @@ logs/
 # Private docs, planning notes, and dataset spreadsheets
 *.md
 !README.md
-!AGENTS.md
 !docs/
 !docs/*.md
 *.xlsx
