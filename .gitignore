@@ -1,0 +1,60 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Java / Spring
+target/
+build/
+.gradle/
+*.class
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+coverage/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Private docs, planning notes, and dataset spreadsheets
+*.md
+*.xlsx
+
+# ML artifacts
+ml/checkpoints/*
+!ml/checkpoints/.gitkeep
+ml/outputs/*
+!ml/outputs/.gitkeep
+ml/cache/*
+!ml/cache/.gitkeep
+
+# Data
+data/raw/*
+!data/raw/.gitkeep
+data/private/*
+!data/private/.gitkeep
+data/samples/videos/*
+!data/samples/videos/.gitkeep
+
+# Runtime uploads and temporary files
+tmp/
+uploads/
